@@ -1,5 +1,5 @@
 
-# Apache Superset install and integration with AthleteData:
+# Apache Superset install and integration with AthleteData (linux):
 
 
  ## Step 1:
