@@ -4,9 +4,9 @@
 * Clone the repository
        
 * Install Python requirements
-  ```
-  cd to src directory and run "pip install -r requirements.txt"
-  ```        
+  
+  cd to _'src'_ directory and run `pip install -r requirements.txt`
+       
 * Install and configure PostgreSQL v13.1 (tested on 10.0 and above)\
 Set path/environment variables.
 `eg.C:\Program Files\PostgreSQL\13\lib`
@@ -14,15 +14,15 @@ Set path/environment variables.
 Set max prepared transactions to non zero value in the _'postgresql.conf'_.
 `max_prepared_transactions = 100`
                
-* Create download folder `eg. C:\Data_Dump)`
+* Create download folder `eg. /home/user/Data_Dump)`
        
 * Configure and encrypt settings.ini
-Modify _'sample_settings.ini'_ to reflect your environment and use scenario and rename to _'settings.ini'_ when done. Sensitive information in the .ini file will get encrypted upon the apps first execution, and the original clear text settings.ini will be deleted. 
+Modify _'sample_settings.ini'_ to reflect your environment and use case scenario and rename to _'settings.ini'_ when done. Sensitive information in the .ini file will get encrypted upon the app's first execution, and the original clear text settings.ini will be deleted. 
 
-  This script uses settings.ini as a base, encrypts all sensitive information in it and generates encrypted_settings.ini file which is then used by the application.
-The original settings.ini is automatically deleted when the application starts, or it can be deleted manually after this script successfully executes. 
-This script is executed automatically when the app (_'web_app_loader_flask.py'_ or _'web_app_loader_apache.py'_) is started for the first time, 
-or it can be executed prior, by running this script manually. It will need to be executed with the same password argument as will be used later for the app.
+  The encryption function uses settings.ini as a base, encrypts all sensitive information in it and generates encrypted_settings.ini file which is then used by the application.
+The original settings.ini is automatically deleted when the application starts, or it can be deleted manually after the _'encrypt_ini_file.py'_ successfully executes. 
+The _'encrypt_ini_file.py'_ script is executed automatically when the app (_'web_app_loader_flask.py'_ or _'web_app_loader_apache.py'_) is started for the first time, 
+or it can be executed prior, by running it manually. It will need to be executed with the same passphrase argument as will be used later for the app.
 If it needs to be re-run (eg passphrase change etc) and the settings.ini has been deleted, simply rename encrypted_settings.ini back to settings.ini, replace all encrypted sections with the plain text, 
 and restart the application or run manually providing the correct passphrase.
 
