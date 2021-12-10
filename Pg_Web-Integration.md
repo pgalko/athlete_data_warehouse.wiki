@@ -1,12 +1,12 @@
 
-# Pg_web install and integration with AthleteData (linux):
+# Pg_Web install and integration with AthleteData (linux):
 https://github.com/sosedoff/pgweb
 
 
 ## Step 1:
 ### Install pg_web.
 if running on linux simply copy the included 'pg_web_linux' binary to a desired location or download a fresh release from here: https://github.com/sosedoff/pgweb/releases.
-If running on windows download a precompiled binary from here: https://github.com/sosedoff/pgweb/releases
+If running on windows download a precompiled binary from here: https://github.com/sosedoff/pgweb/releases.
 More info here: https://github.com/sosedoff/pgweb/wiki/Installation
 
 ## Step 2:
@@ -68,7 +68,7 @@ Help Options:
 Step 3 (Optional):
 ------------------
 Configure pg_web to run as a service
-Create the following file with the below content: '__/etc/systemd/system/pg_web_linux.service'
+Create the following file with the below content: __'/etc/systemd/system/pg_web_linux.service'
 ```
 [Unit]
   Description=pgweb
@@ -86,7 +86,7 @@ Create the following file with the below content: '__/etc/systemd/system/pg_web_
 _ExecStart=<PATH TO PG_WEB BINARY> --bind <HOST IP> --listen=<PORT> --host localhost --port 5432 --user <USER NAME> --pass <PASSWORD> --db <DB NAME> --lock-session_
 
 **Commands to start,stop,restart and enable the pg_web service:**
-systemctl start pg_web_linux.service|systemctl stop pg_web_linux.service|systemctl restart pg_web_linux.service|systemctl enable pg_web_linux.service
+`systemctl start pg_web_linux.service` | `systemctl stop pg_web_linux.service` | `systemctl restart pg_web_linux.service` | `systemctl enable pg_web_linux.service`
 
 ## Step 4 (Optional)
 ### Configure Apache proxy 
