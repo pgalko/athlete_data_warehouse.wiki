@@ -68,7 +68,7 @@ Help Options:
 Step 3 (Optional):
 ------------------
 Configure pg_web to run as a service
-Create the following file with the below content: __'/etc/systemd/system/pg_web_linux.service'
+Create the following file with the below content: _'/etc/systemd/system/pg_web_linux.service'_
 ```
 [Unit]
   Description=pgweb
