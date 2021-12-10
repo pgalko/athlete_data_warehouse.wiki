@@ -1,5 +1,5 @@
 
-# pg_web install and integration with AthleteData (linux):
+# Pg_web install and integration with AthleteData (linux):
 https://github.com/sosedoff/pgweb
 
 
