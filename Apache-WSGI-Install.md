@@ -137,10 +137,10 @@ At a very least you will need to provide [app]: secret_key,[postgresql]: passwor
   from superset.app import create_app
   application = create_app()
   ```
-* Run `sudo python web_app_loader_apache.py`. Once executed you will be prompted to provide an encryption password of your choice to encrypt the _"settings.ini"_ file and all sensitive user data in the DB. It is  important that you remember the password as the password is not saved and you will be asked to provide it every time you restart the app !
-The autosynch loop will be also started at this time and will check for new user data automatically at the intervals specified in settings.ini.
+* Run `sudo python web_app_loader_apache.py` to start/restart Apache web server/mod_wsgi and the flask app. Once executed you will be prompted to provide an encryption password of your choice to encrypt the _"settings.ini"_ file and all sensitive user data in the DB. It is  important that you remember the password as the password is not saved and you will be asked to provide it every time you restart the app !
+The autosynch loop will be also started at this time and will check for new user data automatically at the intervals specified in _'settings.ini'_.
            
-  Browse to **http://apache_site_name_or_ip_address** and you should be able to start experimenting with different download options and settings.
+  Browse to **http://domain_name_or_ip_address** and you should be able to create a user login and start experimenting with different download options and settings.
        
   Upon first submit the user data DB and user role will be created. The DB will be accessible using the usual DB management tools like pgAdmin.   
 The DB role and password for user's DB are derived from user's logon username and password.
