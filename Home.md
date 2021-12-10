@@ -4,5 +4,5 @@ Welcome to the athlete_data_warehouse wiki!
   - [Basic Install](https://github.com/pgalko/athlete_data_warehouse/wiki/Basic-Install)
   - [Apache/mod_wsgi Install](https://github.com/pgalko/athlete_data_warehouse/wiki/Apache-WSGI-Install)
 ### Integrations:
-  - [Data Visualization - Apache Superset Integration](https://github.com/pgalko/athlete_data_warehouse/wiki/Apache-Superset-Integration)
-  - [Data Explorer - Pg_Web Integration](https://github.com/pgalko/athlete_data_warehouse/wiki/Pg_Web-Integration)
+  - [Apache Superset Integration (Data Visualization)](https://github.com/pgalko/athlete_data_warehouse/wiki/Apache-Superset-Integration)
+  - [Pg_Web Integration (DB/Data Explorer)](https://github.com/pgalko/athlete_data_warehouse/wiki/Pg_Web-Integration)
