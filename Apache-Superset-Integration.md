@@ -37,7 +37,7 @@ https://github.com/apache/superset
              uri.port = "5433"
              uri.database = 'sample_db'
          else: 
-        #		
+         #		
              uri.database = str(str2md5(user.username)) + "_Athlete_Data_DB"
              uri.port = "5432"
              uri.username = 'postgres'
