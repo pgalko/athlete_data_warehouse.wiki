@@ -6,3 +6,5 @@ Welcome to the athlete_data_warehouse wiki!
 ### Integrations:
   - [Apache Superset Integration (Data Visualization)](https://github.com/pgalko/athlete_data_warehouse/wiki/Apache-Superset-Integration)
   - [Pg_Web Integration (DB/Data Explorer)](https://github.com/pgalko/athlete_data_warehouse/wiki/Pg_Web-Integration)
+### FAQ:
+  - [FAQ](https://github.com/pgalko/athlete_data_warehouse/wiki/faq)
