@@ -31,13 +31,13 @@ https://github.com/apache/superset
  def DB_CONNECTION_MUTATOR(uri, params, username, security_manager, source):
      user = security_manager.find_user(username=username)
      if user.username != "admin":
- 	 #this block can/should be removed if sample_user or sample_db have not been setup
+ 	#this block can/should be removed if sample_user or sample_db have not been setup
          if user.username == "sample_user":
              uri.username = 'public_ro'
              uri.port = "5433"
              uri.database = 'sample_db'
          else: 
-         #		
+        #		
              uri.database = str(str2md5(user.username)) + "_Athlete_Data_DB"
              uri.port = "5432"
              uri.username = 'postgres'
@@ -105,5 +105,5 @@ https://github.com/apache/superset
  ```
  [superset]
  superset = true
- url = http://127.0.0.1:8088/ --or whathever url you are using for the superset flask app
+ url = http://127.0.0.1:8088/ --or whatever url you are using for the superset flask app
  ```
