@@ -31,7 +31,7 @@ https://github.com/apache/superset
  def DB_CONNECTION_MUTATOR(uri, params, username, security_manager, source):
      user = security_manager.find_user(username=username)
      if user.username != "admin":
- 	    #this block can/should be removed if sample_user or sample_db have not been setup
+ 	 #this block can/should be removed if sample_user or sample_db have not been setup
          if user.username == "sample_user":
              uri.username = 'public_ro'
              uri.port = "5433"
@@ -46,7 +46,7 @@ https://github.com/apache/superset
      return uri, params
 
  ## SUPERSET AUTO LOGIN ##
- # This is to autologin the athletedata user to superset. Refer to sample "custop_security.py" for details.
+ # This is to autologin the athletedata user to superset. Refer to sample "custom_security.py" for details.
  from custom_security import CustomSecurityManager
  CUSTOM_SECURITY_MANAGER = CustomSecurityManager
  ```
