@@ -12,7 +12,7 @@ strava_token_url = https://www.strava.com/oauth/token
 strava_redirect_uri = http://127.0.0.1:5000/strava_confirm
 ``` 
 
-* Basic info about the API 
+* __Basic info about the API__ 
 
 The Strava REST API includes data on athletes, segments, routes, clubs, and gear. It is free to use. The Strava API does not allow you to get data for all Strava public athletes, as you can see on our website.
 
@@ -20,7 +20,7 @@ To get data on athletes, you will have to make an application and request that a
 
 Strava API usage is limited on a per-application basis using both a 15-minute and daily request limit. The default rate limit allows 100 requests every 15 minutes, with up to 1,000 requests per day.
 
-* How to Create an account 
+* __How to Create an account__ 
 
 To start downloading data from Strava API via Athlete_Data_Warehouse utility, you will need to make an application
 
