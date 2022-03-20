@@ -1,5 +1,5 @@
-# Docker setup
-* This guide assumes that you are already running Docker in your environment. If not please review **https://docs.docker.com/desktop/windows/install/** to get started.
+# Running the App as a docker container
+* This guide assumes that you have already deployed Docker in your environment. If not please follow the instructions here: **https://docs.docker.com/desktop/windows/install/** to get started.
 * Browse to **https://github.com/pgalko/athlete_data_warehouse/blob/master/docker/athlete_data_warehouse_docker.zip** and download `athlete_data_warehouse_docker.zip`
        
 * Extract to a local location of your choice maintaining the directory tree
