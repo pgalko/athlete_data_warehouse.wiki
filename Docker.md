@@ -1,4 +1,4 @@
-# Docker environment setup
+# Docker setup
 * This guide assumes that you are already running Docker in your environment. If not please review **https://docs.docker.com/desktop/windows/install/** to get started.
 * Browse to **https://github.com/pgalko/athlete_data_warehouse/blob/master/docker/athlete_data_warehouse_docker.zip** and download `athlete_data_warehouse_docker.zip`
        
