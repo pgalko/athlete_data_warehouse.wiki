@@ -9,7 +9,7 @@ app_key = kshnltbz0q27cb9
 app_secret = 87v96fjcokj7ghr
 redirect_uri = http://127.0.0.1:5000/dropbox_confirm
 ```
-* How to Create an account
+* __How to Create an account__
 
 You'll need to have a Dropbox account to access the APIs. If you don't already have one, you can sign up for a free account here: **https://www.dropbox.com/register**.
 
