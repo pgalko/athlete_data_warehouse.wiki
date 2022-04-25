@@ -35,7 +35,7 @@ and restart the application or run manually providing the correct passphrase.
                      [anticaptcha]: api_key\
 \
 At a very least you will need to provide [app]: secret_key,[postgresql]: password for the application to be able to function, the rest is optional.
-
+More info about Settings & Encryption can be found here: **https://github.com/pgalko/athlete_data_warehouse/wiki/Settings-Encryption**
                
 * Run _"web_app_loader_flask.py"_ to start the app using Flask server, for Apache/mod-wsgi use _"web_app_loader_apache.py"_.
   Once executed you will be prompted to provide an encryption password of your choice to encrypt the _"settings.ini"_ file and all sensitive user data in the DB. It is  important that you remember the password as the password is not saved and you will be asked to provide it every time you restart the app !
