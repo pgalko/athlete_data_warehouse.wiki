@@ -12,5 +12,7 @@ Welcome to the athlete_data_warehouse wiki!
   - [Dropbox](https://github.com/pgalko/athlete_data_warehouse/wiki/Dropbox-API)
   - [Strava](https://github.com/pgalko/athlete_data_warehouse/wiki/Strava-API)
   - [Oura](https://github.com/pgalko/athlete_data_warehouse/wiki/Oura-API)
+### Usage:
+  - [Sections & Functionality Explained](https://github.com/pgalko/athlete_data_warehouse/wiki/sections-functionality)
 ### FAQ:
   - [FAQ](https://github.com/pgalko/athlete_data_warehouse/wiki/faq)
