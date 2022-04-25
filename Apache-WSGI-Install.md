@@ -34,7 +34,7 @@ and restart the application or run manually providing the correct passphrase.
                      [strava]: client_id, client_secret\
                      [anticaptcha]: api_key\
 \
-At a very least you will need to provide [app]: secret_key,[postgresql]: password for the application to be able to function, the rest is optional.
+At a very least you will need to provide [app]: secret_key,[postgresql]: password for the application to be able to function, the rest is optional. More info about Settings & Encryption can be found here: **https://github.com/pgalko/athlete_data_warehouse/wiki/Settings-Encryption**
 * Install Apache\
   https://httpd.apache.org/docs/current/install.html\
 
