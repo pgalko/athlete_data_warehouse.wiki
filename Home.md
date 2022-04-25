@@ -1,5 +1,7 @@
 Welcome to the athlete_data_warehouse wiki!
 
+### Features & Functionality:
+  - [Features & Functionality Explained](https://github.com/pgalko/athlete_data_warehouse/wiki/features-functionality)
 ### Install&Setup:
   - [Basic Install](https://github.com/pgalko/athlete_data_warehouse/wiki/Basic-Install)
   - [Apache/mod_wsgi Install](https://github.com/pgalko/athlete_data_warehouse/wiki/Apache-WSGI-Install)
@@ -12,7 +14,5 @@ Welcome to the athlete_data_warehouse wiki!
   - [Dropbox](https://github.com/pgalko/athlete_data_warehouse/wiki/Dropbox-API)
   - [Strava](https://github.com/pgalko/athlete_data_warehouse/wiki/Strava-API)
   - [Oura](https://github.com/pgalko/athlete_data_warehouse/wiki/Oura-API)
-### Features & Functionality:
-  - [Features & Functionality Explained](https://github.com/pgalko/athlete_data_warehouse/wiki/features-functionality)
 ### FAQ:
   - [FAQ](https://github.com/pgalko/athlete_data_warehouse/wiki/faq)
