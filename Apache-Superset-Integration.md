@@ -96,7 +96,7 @@ https://github.com/apache/superset
  If you have been using Athlete Data for awhile and already have existing users you will need to create the superset user accounts for them manually, superset user accounts for new athletedata users will be created automatically.
  Run the following for each existing user: 
  ```
- flask fab create-user --role ath_role1 --username <AthleteData Username> --firstname <FirstName> --lastname <LastName> --email <AthleteData Username> --password <AthleteData Password>
+ superset fab create-user --role ath_role1 --username <AthleteData Username> --firstname <FirstName> --lastname <LastName> --email <AthleteData Username> --password <AthleteData Password>
  ```
 
  ## Step 11:
