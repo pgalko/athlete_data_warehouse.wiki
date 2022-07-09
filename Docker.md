@@ -70,7 +70,7 @@ services:
     depends_on:
       - db
   superset:
-    image: amancevice/superset
+    image: amancevice/superset:1.4.1
     container_name: superset
     restart: always
     ports: 
